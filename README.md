@@ -1,9 +1,9 @@
-**Customer Shopping Behavior Analysis**
+## Customer Shopping Behavior Analysis**
 This project analyzes customer shopping behavior using transactional data from 3,900 purchases across multiple product categories.
 The objective is to uncover insights into spending patterns, customer segmentation, product performance, and subscription behavior to support strategic business decisions.
 The analysis was performed using Python for data preparation and MS SQL Server for business analysis, with final insights visualized in Power BI.
 
-**Business Problem**
+## Business Problem**
 
 A leading retail company aims to better understand customer purchasing behavior to improve:
 Sales performance
@@ -89,10 +89,15 @@ Measured revenue contribution across different age segments.
 ## Dashboard (Power BI)
 # An interactive Power BI dashboard was developed to visualize
 Revenue distribution
+
 Customer segments
+
 Subscription insights
+
 Shipping behavior comparison
+
 Product performance
+
 This enables stakeholders to explore insights dynamically.
 
  ## Key Business Insights
